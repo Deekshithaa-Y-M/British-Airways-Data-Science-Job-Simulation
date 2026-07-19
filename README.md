@@ -30,7 +30,7 @@ The project follows a structured end-to-end lifecycle:
 
 ---
 
-## 📊 Key Results & Insights
+##  Key Results & Insights
 Through feature importance analysis, the following variables were identified as the strongest predictors of conversion:
 
 * **Purchase Lead:** How far in advance the customer searches/books.
