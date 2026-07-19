@@ -5,7 +5,7 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange)](https://scikit-learn.org/)
 [![BeautifulSoup](https://img.shields.io/badge/Web%20Scraping-BeautifulSoup4-green)](https://www.crummy.com/software/BeautifulSoup/)
 
-## 📌 Project Overview
+##  Project Overview
 To maintain its competitive edge, British Airways needs to convert digital engagement into revenue. This project addresses two critical business needs through a dual-stream data science pipeline:
 
 1.  **Brand Perception:** Analyzing thousands of unstructured third-party reviews to identify operational friction points.
